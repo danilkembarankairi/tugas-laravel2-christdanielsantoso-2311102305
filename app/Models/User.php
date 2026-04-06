@@ -1,5 +1,5 @@
 <?php
-
+        //christ daniel santoso - 2311102305//
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Factories\HasFactory;
